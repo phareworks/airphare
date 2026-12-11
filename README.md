@@ -118,7 +118,7 @@ Worse yet, many network monitors hammer your Wi-Fi radio with constant backgroun
 ## Download & Install
 
 ### Pre-built Release (Signed & Notarized DMG)
-Download the latest universal `.dmg` (`arm64` + `x86_64`) from [**GitHub Releases**](https://github.com/ralksta/airphare/releases/latest), open it, and drag **AirPhare.app** into **Applications**.
+Download the latest universal `.dmg` (`arm64` + `x86_64`) from [**GitHub Releases**](https://github.com/phareworks/airphare/releases/latest), open it, and drag **AirPhare.app** into **Applications**.
 
 ### Build from Source
 
@@ -126,7 +126,7 @@ Requirements: **macOS 15+** and **Xcode / Swift 6 toolchain**. Zero third-party 
 
 ```bash
 # Clone the repository
-git clone https://github.com/ralksta/airphare.git
+git clone https://github.com/phareworks/airphare.git
 cd airphare
 
 # Run unit tests (Swift Testing)

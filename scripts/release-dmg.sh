@@ -199,5 +199,5 @@ EOF
     gh release create "$TAG" "$DMG_PATH" \
         --title "AirPhare $TAG" \
         --notes "$NOTES"
-    echo "==> Published: https://github.com/ralksta/airphare/releases/tag/$TAG"
+    echo "==> Published: https://github.com/phareworks/airphare/releases/tag/$TAG"
 fi
